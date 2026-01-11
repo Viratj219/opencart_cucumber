@@ -1,0 +1,258 @@
+16:32:02.865 [main] INFO  - Goto my account-->Click on Login.. 
+16:32:03.354 [main] INFO  - Entering email and password.. 
+16:32:03.539 [main] INFO  - clicked on login button...
+16:35:27.603 [main] INFO  - Goto my account-->Click on Login.. 
+16:35:28.135 [main] INFO  - Entering email and password.. 
+16:35:28.301 [main] INFO  - clicked on login button...
+16:35:30.434 [main] INFO  - Goto my account-->Click on Login.. 
+16:35:30.877 [main] INFO  - Entering email and password.. 
+16:35:31.072 [main] INFO  - clicked on login button...
+16:35:42.599 [main] INFO  - Goto my account-->Click on Login.. 
+16:35:42.995 [main] INFO  - Entering email and password.. 
+16:35:43.190 [main] INFO  - clicked on login button...
+16:40:39.206 [main] INFO  - Goto my account-->Click on Login.. 
+16:40:39.755 [main] INFO  - Entering email and password.. 
+16:40:39.991 [main] INFO  - clicked on login button...
+16:40:42.056 [main] INFO  - Goto my account-->Click on Login.. 
+16:40:42.591 [main] INFO  - Entering email and password.. 
+16:40:42.777 [main] INFO  - clicked on login button...
+16:40:54.181 [main] INFO  - Goto my account-->Click on Login.. 
+16:40:54.675 [main] INFO  - Entering email and password.. 
+16:40:54.840 [main] INFO  - clicked on login button...
+17:09:48.426 [main] INFO  - Goto my account-->Click on Login.. 
+17:09:48.979 [main] INFO  - Entering email and password.. 
+17:09:49.203 [main] INFO  - clicked on login button...
+17:09:51.146 [main] INFO  - Goto my account-->Click on Login.. 
+17:09:51.643 [main] INFO  - Entering email and password.. 
+17:09:51.867 [main] INFO  - clicked on login button...
+17:10:03.491 [main] INFO  - Goto my account-->Click on Login.. 
+17:10:04.045 [main] INFO  - Entering email and password.. 
+17:10:04.311 [main] INFO  - clicked on login button...
+17:10:37.415 [main] INFO  - Goto my account-->Click on Login.. 
+17:10:38.109 [main] INFO  - Entering email and password.. 
+17:10:38.400 [main] INFO  - clicked on login button...
+17:10:40.449 [main] INFO  - Goto my account-->Click on Login.. 
+17:10:40.966 [main] INFO  - Entering email and password.. 
+17:10:41.298 [main] INFO  - clicked on login button...
+17:10:43.422 [main] INFO  - Goto my account-->Click on Login.. 
+17:10:43.974 [main] INFO  - Entering email and password.. 
+17:10:44.221 [main] INFO  - clicked on login button...
+15:06:47.595 [main] INFO  - Goto my account-->Click on Login.. 
+15:06:49.031 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+15:06:49.040 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:06:49.044 [main] DEBUG - Parsing relationship: /_rels/.rels
+15:06:49.352 [main] TRACE - Loading type system org.apache.poi.schemas.ooxml.system.ooxml
+15:06:49.356 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+15:06:49.358 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+15:06:49.359 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+15:06:49.360 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+15:06:49.362 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+15:06:49.388 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+15:06:49.390 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+15:06:49.398 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+15:06:49.401 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLLANG
+15:06:49.404 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+15:06:49.406 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+15:06:49.407 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+15:06:49.408 [main] TRACE - Reading unresolved handles for type system org.apache.poi.schemas.ooxml.system.ooxml
+15:06:49.468 [main] TRACE - Finished loading type system org.apache.poi.schemas.ooxml.system.ooxml
+15:06:49.470 [main] TRACE - Resolving type for handle themefd26doctype
+15:06:49.570 [main] TRACE - Resolving type for handle stylesheet5d8bdoctype
+15:06:49.577 [main] TRACE - Resolving type for handle ctstylesheet4257type
+15:06:49.587 [main] TRACE - Resolving type for handle ctfonts6623type
+15:06:49.594 [main] TRACE - Resolving type for handle ctfont14d8type
+15:06:49.606 [main] TRACE - Resolving type for handle ctfills2c6ftype
+15:06:49.611 [main] TRACE - Resolving type for handle ctfill550ctype
+15:06:49.615 [main] TRACE - Resolving type for handle ctborders0d66type
+15:06:49.620 [main] TRACE - Resolving type for handle ctborderf935type
+15:06:49.623 [main] TRACE - Resolving type for handle ctcellxfs1322type
+15:06:49.628 [main] TRACE - Resolving type for handle ctxf97f7type
+15:06:49.631 [main] TRACE - Resolving type for handle ctcellstylexfsa81ftype
+15:06:49.634 [main] TRACE - Resolving type for handle ctdxfsb26atype
+15:06:49.638 [main] TRACE - Resolving type for handle cttablestyles872ftype
+15:06:49.642 [main] TRACE - Resolving type for handle sstf81fdoctype
+15:06:49.649 [main] TRACE - Resolving type for handle ctsst44f3type
+15:06:49.662 [main] TRACE - Resolving type for handle ctrsta472type
+15:06:49.685 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+15:06:49.686 [main] TRACE - Resolving type for handle workbookec17doctype
+15:06:49.693 [main] TRACE - Resolving type for handle ctworkbook83c3type
+15:06:49.698 [main] TRACE - Resolving type for handle ctsheets49fdtype
+15:06:49.701 [main] TRACE - Resolving type for handle ctsheet4dbetype
+15:06:49.706 [main] TRACE - Resolving type for handle strelationshipid1e94type
+15:06:49.714 [main] TRACE - Resolving type for handle worksheetf539doctype
+15:06:49.721 [main] TRACE - Resolving type for handle ctworksheet530dtype
+15:06:49.731 [main] TRACE - Resolving type for handle ctsheetdata8408type
+15:06:49.734 [main] TRACE - Resolving type for handle ctrowdd39type
+15:06:49.738 [main] TRACE - Resolving type for handle ctcell842btype
+15:06:49.744 [main] TRACE - Resolving type for handle stcellrefe4e0type
+15:06:49.754 [main] TRACE - Resolving type for handle ctcols627ctype
+15:06:49.760 [main] TRACE - Resolving type for handle ctcola95ftype
+15:06:49.775 [main] TRACE - Resolving type for handle cthyperlinks6416type
+15:06:49.779 [main] TRACE - Resolving type for handle cthyperlink0c85type
+15:06:49.787 [main] TRACE - Resolving type for handle stxstringf179type
+15:06:49.789 [main] TRACE - Resolving type for handle stcelltypebf95type
+15:07:03.007 [main] INFO  - Goto my account-->Click on Login.. 
+15:07:03.535 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+15:07:03.536 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:07:03.537 [main] DEBUG - Parsing relationship: /_rels/.rels
+15:07:03.552 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+15:07:16.346 [main] INFO  - Goto my account-->Click on Login.. 
+15:07:17.259 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+15:07:17.261 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:07:17.264 [main] DEBUG - Parsing relationship: /_rels/.rels
+15:07:17.281 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+15:10:03.900 [main] INFO  - Goto my account-->Click on Login.. 
+15:10:05.300 [main] INFO  - Entering email and password.. 
+15:10:06.085 [main] INFO  - clicked on login button...
+15:10:09.756 [main] INFO  - Goto my account-->Click on Login.. 
+15:10:11.144 [main] INFO  - Entering email and password.. 
+15:10:11.723 [main] INFO  - clicked on login button...
+15:10:24.443 [main] INFO  - Goto my account-->Click on Login.. 
+15:10:25.066 [main] INFO  - Entering email and password.. 
+15:10:25.412 [main] INFO  - clicked on login button...
+15:10:38.220 [main] INFO  - Goto my account-->Click on Login.. 
+15:10:39.511 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+15:10:39.517 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:10:39.519 [main] DEBUG - Parsing relationship: /_rels/.rels
+15:10:39.695 [main] TRACE - Loading type system org.apache.poi.schemas.ooxml.system.ooxml
+15:10:39.697 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+15:10:39.698 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+15:10:39.698 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+15:10:39.698 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+15:10:39.699 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+15:10:39.706 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+15:10:39.706 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+15:10:39.710 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+15:10:39.711 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLLANG
+15:10:39.712 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+15:10:39.712 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+15:10:39.713 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+15:10:39.714 [main] TRACE - Reading unresolved handles for type system org.apache.poi.schemas.ooxml.system.ooxml
+15:10:39.755 [main] TRACE - Finished loading type system org.apache.poi.schemas.ooxml.system.ooxml
+15:10:39.755 [main] TRACE - Resolving type for handle themefd26doctype
+15:10:39.809 [main] TRACE - Resolving type for handle stylesheet5d8bdoctype
+15:10:39.816 [main] TRACE - Resolving type for handle ctstylesheet4257type
+15:10:39.821 [main] TRACE - Resolving type for handle ctfonts6623type
+15:10:39.822 [main] TRACE - Resolving type for handle ctfont14d8type
+15:10:39.829 [main] TRACE - Resolving type for handle ctfills2c6ftype
+15:10:39.831 [main] TRACE - Resolving type for handle ctfill550ctype
+15:10:39.833 [main] TRACE - Resolving type for handle ctborders0d66type
+15:10:39.835 [main] TRACE - Resolving type for handle ctborderf935type
+15:10:39.838 [main] TRACE - Resolving type for handle ctcellxfs1322type
+15:10:39.841 [main] TRACE - Resolving type for handle ctxf97f7type
+15:10:39.844 [main] TRACE - Resolving type for handle ctcellstylexfsa81ftype
+15:10:39.845 [main] TRACE - Resolving type for handle ctdxfsb26atype
+15:10:39.846 [main] TRACE - Resolving type for handle cttablestyles872ftype
+15:10:39.849 [main] TRACE - Resolving type for handle sstf81fdoctype
+15:10:39.855 [main] TRACE - Resolving type for handle ctsst44f3type
+15:10:39.867 [main] TRACE - Resolving type for handle ctrsta472type
+15:10:39.889 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+15:10:39.890 [main] TRACE - Resolving type for handle workbookec17doctype
+15:10:39.894 [main] TRACE - Resolving type for handle ctworkbook83c3type
+15:10:39.897 [main] TRACE - Resolving type for handle ctsheets49fdtype
+15:10:39.898 [main] TRACE - Resolving type for handle ctsheet4dbetype
+15:10:39.900 [main] TRACE - Resolving type for handle strelationshipid1e94type
+15:10:39.902 [main] TRACE - Resolving type for handle worksheetf539doctype
+15:10:39.907 [main] TRACE - Resolving type for handle ctworksheet530dtype
+15:10:39.915 [main] TRACE - Resolving type for handle ctsheetdata8408type
+15:10:39.917 [main] TRACE - Resolving type for handle ctrowdd39type
+15:10:39.920 [main] TRACE - Resolving type for handle ctcell842btype
+15:10:39.925 [main] TRACE - Resolving type for handle stcellrefe4e0type
+15:10:39.929 [main] TRACE - Resolving type for handle ctcols627ctype
+15:10:39.932 [main] TRACE - Resolving type for handle ctcola95ftype
+15:10:39.948 [main] TRACE - Resolving type for handle cthyperlinks6416type
+15:10:39.952 [main] TRACE - Resolving type for handle cthyperlink0c85type
+15:10:39.959 [main] TRACE - Resolving type for handle stxstringf179type
+15:10:39.962 [main] TRACE - Resolving type for handle stcelltypebf95type
+15:10:54.164 [main] INFO  - Goto my account-->Click on Login.. 
+15:10:55.006 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+15:10:55.007 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:10:55.007 [main] DEBUG - Parsing relationship: /_rels/.rels
+15:10:55.037 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+15:11:08.306 [main] INFO  - Goto my account-->Click on Login.. 
+15:11:09.225 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+15:11:09.229 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:11:09.231 [main] DEBUG - Parsing relationship: /_rels/.rels
+15:11:09.256 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+15:14:03.177 [main] INFO  - Goto my account-->Click on Login.. 
+15:14:04.367 [main] INFO  - Entering email and password.. 
+15:14:05.252 [main] INFO  - clicked on login button...
+15:14:08.752 [main] INFO  - Goto my account-->Click on Login.. 
+15:14:09.797 [main] INFO  - Entering email and password.. 
+15:14:10.591 [main] INFO  - clicked on login button...
+15:14:22.992 [main] INFO  - Goto my account-->Click on Login.. 
+15:14:24.237 [main] INFO  - Entering email and password.. 
+15:14:24.734 [main] INFO  - clicked on login button...
+15:14:36.923 [main] INFO  - Goto my account-->Click on Login.. 
+15:14:37.993 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+15:14:38.000 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:14:38.003 [main] DEBUG - Parsing relationship: /_rels/.rels
+15:14:38.183 [main] TRACE - Loading type system org.apache.poi.schemas.ooxml.system.ooxml
+15:14:38.185 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+15:14:38.185 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+15:14:38.186 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+15:14:38.186 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+15:14:38.187 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+15:14:38.195 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+15:14:38.195 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+15:14:38.199 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+15:14:38.200 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLLANG
+15:14:38.201 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+15:14:38.202 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+15:14:38.203 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+15:14:38.204 [main] TRACE - Reading unresolved handles for type system org.apache.poi.schemas.ooxml.system.ooxml
+15:14:38.248 [main] TRACE - Finished loading type system org.apache.poi.schemas.ooxml.system.ooxml
+15:14:38.248 [main] TRACE - Resolving type for handle themefd26doctype
+15:14:38.299 [main] TRACE - Resolving type for handle stylesheet5d8bdoctype
+15:14:38.307 [main] TRACE - Resolving type for handle ctstylesheet4257type
+15:14:38.314 [main] TRACE - Resolving type for handle ctfonts6623type
+15:14:38.319 [main] TRACE - Resolving type for handle ctfont14d8type
+15:14:38.342 [main] TRACE - Resolving type for handle ctfills2c6ftype
+15:14:38.345 [main] TRACE - Resolving type for handle ctfill550ctype
+15:14:38.348 [main] TRACE - Resolving type for handle ctborders0d66type
+15:14:38.351 [main] TRACE - Resolving type for handle ctborderf935type
+15:14:38.356 [main] TRACE - Resolving type for handle ctcellxfs1322type
+15:14:38.359 [main] TRACE - Resolving type for handle ctxf97f7type
+15:14:38.361 [main] TRACE - Resolving type for handle ctcellstylexfsa81ftype
+15:14:38.363 [main] TRACE - Resolving type for handle ctdxfsb26atype
+15:14:38.365 [main] TRACE - Resolving type for handle cttablestyles872ftype
+15:14:38.369 [main] TRACE - Resolving type for handle sstf81fdoctype
+15:14:38.374 [main] TRACE - Resolving type for handle ctsst44f3type
+15:14:38.386 [main] TRACE - Resolving type for handle ctrsta472type
+15:14:38.401 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+15:14:38.402 [main] TRACE - Resolving type for handle workbookec17doctype
+15:14:38.410 [main] TRACE - Resolving type for handle ctworkbook83c3type
+15:14:38.414 [main] TRACE - Resolving type for handle ctsheets49fdtype
+15:14:38.416 [main] TRACE - Resolving type for handle ctsheet4dbetype
+15:14:38.417 [main] TRACE - Resolving type for handle strelationshipid1e94type
+15:14:38.419 [main] TRACE - Resolving type for handle worksheetf539doctype
+15:14:38.426 [main] TRACE - Resolving type for handle ctworksheet530dtype
+15:14:38.444 [main] TRACE - Resolving type for handle ctsheetdata8408type
+15:14:38.446 [main] TRACE - Resolving type for handle ctrowdd39type
+15:14:38.452 [main] TRACE - Resolving type for handle ctcell842btype
+15:14:38.465 [main] TRACE - Resolving type for handle stcellrefe4e0type
+15:14:38.470 [main] TRACE - Resolving type for handle ctcols627ctype
+15:14:38.473 [main] TRACE - Resolving type for handle ctcola95ftype
+15:14:38.488 [main] TRACE - Resolving type for handle cthyperlinks6416type
+15:14:38.496 [main] TRACE - Resolving type for handle cthyperlink0c85type
+15:14:38.501 [main] TRACE - Resolving type for handle stxstringf179type
+15:14:38.503 [main] TRACE - Resolving type for handle stcelltypebf95type
+15:14:52.021 [main] INFO  - Goto my account-->Click on Login.. 
+15:14:53.277 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+15:14:53.282 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:14:53.283 [main] DEBUG - Parsing relationship: /_rels/.rels
+15:14:53.324 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+15:15:05.487 [main] INFO  - Goto my account-->Click on Login.. 
+15:15:06.514 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+15:15:06.516 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+15:15:06.519 [main] DEBUG - Parsing relationship: /_rels/.rels
+15:15:06.544 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+15:17:06.735 [main] INFO  - Goto my account-->Click on Login.. 
+15:17:08.307 [main] INFO  - Entering email and password.. 
+15:17:09.157 [main] INFO  - clicked on login button...
+15:17:12.989 [main] INFO  - Goto my account-->Click on Login.. 
+15:17:14.253 [main] INFO  - Entering email and password.. 
+15:17:15.284 [main] INFO  - clicked on login button...
+15:17:28.134 [main] INFO  - Goto my account-->Click on Login.. 
+15:17:28.700 [main] INFO  - Entering email and password.. 
+15:17:29.164 [main] INFO  - clicked on login button...

@@ -1,0 +1,22 @@
+-------------------------------------------------------------------------------
+Test set: testRunner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 43.98 s <<< FAILURE! -- in testRunner.TestRunner
+Login with Valid Credentials.Login Data Driven #1 -- Time elapsed: 15.98 s <<< FAILURE!
+java.lang.AssertionError: expected:<false> but was:<true>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at stepDefinitions.LoginSteps.user_navigates_to_my_account_page(LoginSteps.java:62)
+	at ✽.the user should be redirected to the MyAccount Page(file:///C:/Automation/myworkspaces/Seleniumwebdriver/opencart_cucumber/./Features/Login.feature:15)
+
+Login with Valid Credentials.Login Data Driven #2 -- Time elapsed: 12.82 s <<< FAILURE!
+java.lang.AssertionError: expected:<false> but was:<true>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at stepDefinitions.LoginSteps.user_navigates_to_my_account_page(LoginSteps.java:62)
+	at ✽.the user should be redirected to the MyAccount Page(file:///C:/Automation/myworkspaces/Seleniumwebdriver/opencart_cucumber/./Features/Login.feature:15)
+
